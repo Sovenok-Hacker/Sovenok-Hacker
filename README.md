@@ -1,6 +1,6 @@
 ## About me
 - Name: __Artem__
-- Age: __15__
+- Age: __16__
 - I live in __🇷🇺Moscow__
 - __Native Russian speaker__
 ### I am ...
